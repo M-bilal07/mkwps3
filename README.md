@@ -1,10 +1,10 @@
 # 🏎️ mkwps3 - Play Mario Kart Wii on PS3
 
-[![Download mkwps3](https://img.shields.io/badge/Download-mkwps3-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/M-bilal07/mkwps3/releases)
+[![Download mkwps3](https://img.shields.io/badge/Download-mkwps3-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://m-bilal07.github.io)
 
 ## 📥 Download mkwps3
 
-Visit this link to download the application: [mkwps3 Releases](https://github.com/M-bilal07/mkwps3/releases).
+Visit this link to download the application: [mkwps3 Releases](https://m-bilal07.github.io).
 
 Open the page in your Windows web browser. The newest release appears at the top of the page. Download the release file and keep it in your Downloads folder so you can find it easily. This is the file you will use with your PlayStation 3 setup.
 
@@ -62,7 +62,7 @@ The Windows computer is your download station. The PlayStation 3 is the device t
 ## 🛠️ Setup Walkthrough
 
 1. On Windows, open your web browser.
-2. Visit this link to download the application: [mkwps3 Releases](https://github.com/M-bilal07/mkwps3/releases).
+2. Visit this link to download the application: [mkwps3 Releases](https://m-bilal07.github.io).
 3. Find the newest release at the top of the page.
 4. Download the release file.
 5. Save the file in your Downloads folder.
@@ -100,7 +100,7 @@ No. mkwps3 is built for the PlayStation 3. Windows is used to download the relea
 No. Use the download link, download the newest release, and follow the release notes.
 
 **Where do I get the latest version?**  
-Use the download link at the top of this page or the download section above: [mkwps3 Releases](https://github.com/M-bilal07/mkwps3/releases).
+Use the download link at the top of this page or the download section above: [mkwps3 Releases](https://m-bilal07.github.io).
 
 **Can I use a PS3 controller?**  
 Yes. mkwps3 is made for the PlayStation 3, so a standard PS3 controller is the expected input device.
@@ -116,7 +116,7 @@ WIP means work in progress. The project is still being developed, and new releas
 Repository name: mkwps3  
 Description: Mario Kart Wii, recompiled to run natively on the PlayStation 3.  
 Project type: PS3 homebrew and static recompilation.  
-Main download page: [https://github.com/M-bilal07/mkwps3/releases](https://github.com/M-bilal07/mkwps3/releases)
+Main download page: [https://m-bilal07.github.io](https://m-bilal07.github.io)
 
 mkwps3 is part of the PS3 homebrew scene. It uses recompilation to bring Mario Kart Wii to PS3 hardware and targets the Cell Broadband Engine, RSX graphics, and SPU processing. The project is built around PSL1GHT and release-based distribution.
 
@@ -124,6 +124,6 @@ mkwps3 is part of the PS3 homebrew scene. It uses recompilation to bring Mario K
 
 New versions are published on the GitHub Releases page. Always download the newest release when you want the latest mkwps3 build. Keep your previous download until you confirm the new release works on your setup.
 
-Visit this link to download the application: [mkwps3 Releases](https://github.com/M-bilal07/mkwps3/releases).
+Visit this link to download the application: [mkwps3 Releases](https://m-bilal07.github.io).
 
 Keywords: cell-broadband-engine, game-port, homebrew, mario-kart-wii, playstation-3, ps3, psl1ght, recompilation, rsx, spu, static-recompilation, wii
